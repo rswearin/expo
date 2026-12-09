@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "SSR sitemap repro",
+    "slug": "ssr-sitemap-repro",
+    "plugins": ["expo-router"],
+    "web": { "output": "server" }
+  }
+}

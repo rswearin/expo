@@ -1,0 +1,23 @@
+
+> expo-router-ssr-sitemap-repro@1.0.0 check
+> node check-home-scripts.mjs
+
+{
+  "route": "/",
+  "marker": "sitemap-system-info",
+  "scripts": [
+    {
+      "path": "/_expo/static/js/web/entry-8d254275dd1d65e58a347f4ef95b222a.js",
+      "containsSitemapUI": true
+    },
+    {
+      "path": "/_expo/static/js/web/_layout-6f5cb9aa9cac214f0242a5705a5e2847.js",
+      "containsSitemapUI": false
+    },
+    {
+      "path": "/_expo/static/js/web/index-fd264b6e52a0bec234c898e26d3efa12.js",
+      "containsSitemapUI": false
+    }
+  ]
+}
+Reproduced: the Home route loads the generated sitemap UI.
