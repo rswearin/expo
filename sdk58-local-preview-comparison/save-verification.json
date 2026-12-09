@@ -1,0 +1,28 @@
+{
+  "method": "Sequential title edits through the three interactive localhost browser tabs",
+  "sharedBackend": "One Hono test ticket on workerd",
+  "observationsWithoutReload": [
+    {
+      "savedFrom": "Optimized Expo #55184",
+      "observedIn": [
+        "Stock Expo SDK 58",
+        "TanStack Start"
+      ]
+    },
+    {
+      "savedFrom": "Stock Expo SDK 58",
+      "observedIn": [
+        "Optimized Expo #55184",
+        "TanStack Start"
+      ]
+    },
+    {
+      "savedFrom": "TanStack Start",
+      "observedIn": [
+        "Optimized Expo #55184",
+        "Stock Expo SDK 58"
+      ]
+    }
+  ],
+  "matchingFinalApiRevision": 3
+}
