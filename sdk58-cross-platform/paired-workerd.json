@@ -1,0 +1,1812 @@
+{
+  "chromium": "159.0.8154.58",
+  "samples": 16,
+  "assetCompression": "br",
+  "scenarios": {
+    "loopback": null,
+    "throttled": {
+      "latency": 40,
+      "downloadThroughput": 1250000,
+      "uploadThroughput": 625000
+    }
+  },
+  "smoke": {
+    "passed": true,
+    "result": "Each SSR page rendered the same record. Manual and agent saves propagated to every peer, stale write returned 409, and reload showed the latest revision."
+  },
+  "tanstack": {
+    "initialJsCss": {
+      "raw": 351574,
+      "gzip": 112956,
+      "brotli": 98129
+    },
+    "allClientJsCss": {
+      "raw": 351574,
+      "gzip": 112956,
+      "brotli": 98129
+    },
+    "workerModules": {
+      "raw": 966152,
+      "gzip": 216614,
+      "brotli": 151951
+    },
+    "initialFiles": [
+      "dom-ticket-BuZwRCPa.css",
+      "index-DqRJ4eI7.js",
+      "routes-BjNMVgiu.js"
+    ],
+    "timings": {
+      "loopback": {
+        "ttfb": {
+          "p50": 2,
+          "p75": 2
+        },
+        "fcp": {
+          "p50": 24,
+          "p75": 24
+        },
+        "lcp": {
+          "p50": 24,
+          "p75": 24
+        },
+        "hydration": {
+          "p50": 34,
+          "p75": 34
+        }
+      },
+      "throttled": {
+        "ttfb": {
+          "p50": 41,
+          "p75": 41
+        },
+        "fcp": {
+          "p50": 124,
+          "p75": 136
+        },
+        "lcp": {
+          "p50": 124,
+          "p75": 136
+        },
+        "hydration": {
+          "p50": 262,
+          "p75": 266
+        }
+      }
+    }
+  },
+  "expo": {
+    "initialJsCss": {
+      "raw": 1148526,
+      "gzip": 303666,
+      "brotli": 241553
+    },
+    "allClientJsCss": {
+      "raw": 1148526,
+      "gzip": 303666,
+      "brotli": 241553
+    },
+    "workerModules": {
+      "raw": 1443811,
+      "gzip": 391490,
+      "brotli": 291761
+    },
+    "initialFiles": [
+      "dom-ticket-b58a573a9a67261a2835272c12403571.css",
+      "__common-5b634822c49a2fd681a37479a463a727.js",
+      "__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+      "_layout-50efab32ed7173f9566454e9222054df.js",
+      "entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+      "index-9678de01a76b4feec8dc4d7dcdabb543.js"
+    ],
+    "timings": {
+      "loopback": {
+        "ttfb": {
+          "p50": 3,
+          "p75": 3
+        },
+        "fcp": {
+          "p50": 24,
+          "p75": 28
+        },
+        "lcp": {
+          "p50": 24,
+          "p75": 28
+        },
+        "hydration": {
+          "p50": 67,
+          "p75": 68
+        }
+      },
+      "throttled": {
+        "ttfb": {
+          "p50": 41,
+          "p75": 41
+        },
+        "fcp": {
+          "p50": 136,
+          "p75": 136
+        },
+        "lcp": {
+          "p50": 136,
+          "p75": 136
+        },
+        "hydration": {
+          "p50": 498,
+          "p75": 502
+        }
+      }
+    }
+  },
+  "expo-reuse-match": {
+    "initialJsCss": {
+      "raw": 321426,
+      "gzip": 97821,
+      "brotli": 83929
+    },
+    "allClientJsCss": {
+      "raw": 678183,
+      "gzip": 207633,
+      "brotli": 178817
+    },
+    "workerModules": {
+      "raw": 1301081,
+      "gzip": 358661,
+      "brotli": 268937
+    },
+    "initialFiles": [
+      "dom-ticket-b58a573a9a67261a2835272c12403571.css",
+      "__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+      "entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+    ],
+    "timings": {
+      "loopback": {
+        "ttfb": {
+          "p50": 2,
+          "p75": 2
+        },
+        "fcp": {
+          "p50": 24,
+          "p75": 28
+        },
+        "lcp": {
+          "p50": 24,
+          "p75": 28
+        },
+        "hydration": {
+          "p50": 30,
+          "p75": 31
+        }
+      },
+      "throttled": {
+        "ttfb": {
+          "p50": 41,
+          "p75": 41
+        },
+        "fcp": {
+          "p50": 128,
+          "p75": 136
+        },
+        "lcp": {
+          "p50": 128,
+          "p75": 136
+        },
+        "hydration": {
+          "p50": 241,
+          "p75": 241
+        }
+      }
+    }
+  },
+  "expo-parity": {
+    "initialJsCss": {
+      "raw": 322649,
+      "gzip": 98309,
+      "brotli": 84323
+    },
+    "allClientJsCss": {
+      "raw": 680098,
+      "gzip": 208382,
+      "brotli": 179473
+    },
+    "workerModules": {
+      "raw": 1303100,
+      "gzip": 359369,
+      "brotli": 269632
+    },
+    "initialFiles": [
+      "dom-ticket-b58a573a9a67261a2835272c12403571.css",
+      "__expo-startup-282233609688e2494b61bce454358cc1.js",
+      "entry-08b4cc170035928d5a3f1b0044422982.js"
+    ],
+    "timings": {
+      "loopback": {
+        "ttfb": {
+          "p50": 2,
+          "p75": 2
+        },
+        "fcp": {
+          "p50": 24,
+          "p75": 28
+        },
+        "lcp": {
+          "p50": 24,
+          "p75": 28
+        },
+        "hydration": {
+          "p50": 30,
+          "p75": 32
+        }
+      },
+      "throttled": {
+        "ttfb": {
+          "p50": 41,
+          "p75": 41
+        },
+        "fcp": {
+          "p50": 136,
+          "p75": 136
+        },
+        "lcp": {
+          "p50": 136,
+          "p75": 136
+        },
+        "hydration": {
+          "p50": 244,
+          "p75": 245
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "expo": {
+      "change": {
+        "brotli": 1.4615862792854304,
+        "p75Lcp": 0,
+        "p75Hydration": 0.887218045112782
+      },
+      "comparable": false
+    },
+    "expo-reuse-match": {
+      "change": {
+        "brotli": -0.14470747689266172,
+        "p75Lcp": 0,
+        "p75Hydration": -0.09398496240601506
+      },
+      "comparable": true
+    },
+    "expo-parity": {
+      "change": {
+        "brotli": -0.14069235394225965,
+        "p75Lcp": 0,
+        "p75Hydration": -0.07894736842105265
+      },
+      "comparable": true
+    }
+  },
+  "observations": {
+    "loopback": {
+      "tanstack": [
+        {
+          "ttfb": 2.300000011920929,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 35,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2.200000047683716,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 33.80000001192093,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 32.40000003576279,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 3.300000011920929,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 35.80000001192093,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2.300000011920929,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 34.89999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2.099999964237213,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 33.59999996423721,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 34.39999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2.099999964237213,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 33.299999952316284,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 33.60000002384186,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 33.89999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 35.39999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2.5,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 33.89999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 2.099999964237213,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 33.39999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 1.9000000357627869,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 33.5,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 1.800000011920929,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 32.80000001192093,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 16,
+          "lcp": 16,
+          "hydration": 32.89999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        }
+      ],
+      "expo": [
+        {
+          "ttfb": 2.700000047683716,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 67.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.699999988079071,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 64.40000003576279,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 3.099999964237213,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 67,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.5,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 66.10000002384186,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.5,
+          "fcp": 20,
+          "lcp": 20,
+          "hydration": 73.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.900000035762787,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 71.60000002384186,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 4.300000011920929,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 68.60000002384186,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.5,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 67.60000002384186,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.300000011920929,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 65.90000003576279,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 3,
+          "fcp": 20,
+          "lcp": 20,
+          "hydration": 63.59999996423721,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.699999988079071,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 67.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.400000035762787,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 65.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.5,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 65.30000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.900000035762787,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 66.90000003576279,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.599999964237213,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 67.19999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 2.399999976158142,
+          "fcp": 20,
+          "lcp": 20,
+          "hydration": 67.09999996423721,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        }
+      ],
+      "expo-reuse-match": [
+        {
+          "ttfb": 2,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 30.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 2.100000023841858,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 30.899999976158142,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 2.199999988079071,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 31.30000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 2,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 29.69999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.9000000357627869,
+          "fcp": 20,
+          "lcp": 20,
+          "hydration": 30.30000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 2.699999988079071,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 30.399999976158142,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 28.599999964237213,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 2.900000035762787,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 31.100000023841858,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.9000000357627869,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 31.30000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.800000011920929,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 31.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.800000011920929,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 28.69999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.699999988079071,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 31.19999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.699999988079071,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 29.399999976158142,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.800000011920929,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 29.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.800000011920929,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 30.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 16,
+          "lcp": 16,
+          "hydration": 28.399999976158142,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        }
+      ],
+      "expo-parity": [
+        {
+          "ttfb": 2,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 28.599999964237213,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 2,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 29.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 2.199999988079071,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 29.299999952316284,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 2.199999988079071,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 29.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 31.799999952316284,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 2.699999988079071,
+          "fcp": 32,
+          "lcp": 32,
+          "hydration": 31.799999952316284,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.699999988079071,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 28,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 28.299999952316284,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 30.399999976158142,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 2,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 31.799999952316284,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 28,
+          "lcp": 28,
+          "hydration": 30.600000023841858,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.899999976158142,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 31.19999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.9000000357627869,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 31.600000023841858,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.699999988079071,
+          "fcp": 16,
+          "lcp": 16,
+          "hydration": 28.69999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 1.800000011920929,
+          "fcp": 24,
+          "lcp": 24,
+          "hydration": 29.600000023841858,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 2,
+          "fcp": 20,
+          "lcp": 20,
+          "hydration": 32.10000002384186,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        }
+      ]
+    },
+    "throttled": {
+      "tanstack": [
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 273.2999999523163,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 261.7999999523163,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 140,
+          "lcp": 140,
+          "hydration": 265.69999998807907,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 270.10000002384186,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 266.69999998807907,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 120,
+          "lcp": 120,
+          "hydration": 257.30000001192093,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 264.10000002384186,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 261.80000001192093,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 262.10000002384186,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 265,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 258.0999999642372,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 265.69999998807907,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 128,
+          "lcp": 128,
+          "hydration": 259.89999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 120,
+          "lcp": 120,
+          "hydration": 259.30000001192093,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 260.39999997615814,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 263,
+          "assets": [
+            "/assets/dom-ticket-BuZwRCPa.css",
+            "/assets/index-DqRJ4eI7.js",
+            "/assets/routes-BjNMVgiu.js"
+          ]
+        }
+      ],
+      "expo": [
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 499.5999999642372,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 497.9000000357628,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 508.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 502.30000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 502.89999997615814,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 498.9000000357628,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.69999998807907,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 502.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 140,
+          "lcp": 140,
+          "hydration": 494.19999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 492.0999999642372,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 120,
+          "lcp": 120,
+          "hydration": 493.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 120,
+          "lcp": 120,
+          "hydration": 489.4000000357628,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 505.89999997615814,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 496.89999997615814,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 498.10000002384186,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 489,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 494,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+            "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+            "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+            "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+            "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js"
+          ]
+        }
+      ],
+      "expo-reuse-match": [
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 245.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 132,
+          "lcp": 132,
+          "hydration": 240.69999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 238,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 241,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 128,
+          "lcp": 128,
+          "hydration": 238.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 241.30000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 128,
+          "lcp": 128,
+          "hydration": 241.89999997615814,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 128,
+          "lcp": 128,
+          "hydration": 240.69999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 120,
+          "lcp": 120,
+          "hydration": 237.4000000357628,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 128,
+          "lcp": 128,
+          "hydration": 240.19999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 241.20000004768372,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 241.70000004768372,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 128,
+          "lcp": 128,
+          "hydration": 239.69999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 128,
+          "lcp": 128,
+          "hydration": 239.4000000357628,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 128,
+          "lcp": 128,
+          "hydration": 241.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 140,
+          "lcp": 140,
+          "hydration": 240.0999999642372,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-5e4a95728d614da092ec5b74e9e595a5.js",
+            "/_expo/static/js/web/entry-c607b88fd62a77778cc7a1f4ff5a2c2f.js"
+          ]
+        }
+      ],
+      "expo-parity": [
+        {
+          "ttfb": 40.69999998807907,
+          "fcp": 140,
+          "lcp": 140,
+          "hydration": 267.5,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 247,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 244.39999997615814,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 245.70000004768372,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 238,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 240.5999999642372,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 140,
+          "lcp": 140,
+          "hydration": 244.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 242,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.59999996423721,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 244,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 247.19999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 244.80000001192093,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 240.4000000357628,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 240.69999998807907,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 124,
+          "lcp": 124,
+          "hydration": 244.39999997615814,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.60000002384186,
+          "fcp": 136,
+          "lcp": 136,
+          "hydration": 244,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        },
+        {
+          "ttfb": 40.5,
+          "fcp": 120,
+          "lcp": 120,
+          "hydration": 239.9000000357628,
+          "assets": [
+            "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+            "/_expo/static/js/web/__expo-startup-282233609688e2494b61bce454358cc1.js",
+            "/_expo/static/js/web/entry-08b4cc170035928d5a3f1b0044422982.js"
+          ]
+        }
+      ]
+    }
+  }
+}

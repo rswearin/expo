@@ -1,0 +1,23 @@
+{
+  "platform": "ios",
+  "device": "iPhone 17 simulator (iOS 27.2)",
+  "previousRecordAppearedInUI": true,
+  "detailsRoundTrip": true,
+  "ownSaveAppearedInUI": true,
+  "independentBackendRead": true,
+  "before": {
+    "ticket": {
+      "title": "Cross platform web saved",
+      "status": "in-progress"
+    },
+    "revision": 1
+  },
+  "after": {
+    "ticket": {
+      "title": "Cross platform iOS saved",
+      "status": "done"
+    },
+    "revision": 2
+  },
+  "observedAndroidEditWithoutRelaunch": true
+}

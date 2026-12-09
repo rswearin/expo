@@ -1,0 +1,22 @@
+{
+  "platform": "android",
+  "device": "arm64 Android 16 emulator (API 36)",
+  "previousRecordAppearedInUI": true,
+  "detailsRoundTrip": true,
+  "ownSaveAppearedInUI": true,
+  "independentBackendRead": true,
+  "before": {
+    "ticket": {
+      "title": "Cross platform iOS saved",
+      "status": "done"
+    },
+    "revision": 2
+  },
+  "after": {
+    "ticket": {
+      "title": "Cross platform Android saved",
+      "status": "todo"
+    },
+    "revision": 3
+  }
+}

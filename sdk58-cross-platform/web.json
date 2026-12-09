@@ -1,0 +1,19 @@
+{
+  "browser": "159.0.8154.58",
+  "SSRWithoutJavaScript": true,
+  "initialBrowserSlot": true,
+  "startupAssets": [
+    "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+    "/_expo/static/js/web/__expo-startup-e74a9d1ee633d93860f31b921e0c681e.js",
+    "/_expo/static/js/web/entry-d683e142aa7ea3184cfa104fd493cbe5.js"
+  ],
+  "lazyCompatibilityRoundTrip": true,
+  "saved": {
+    "ticket": {
+      "title": "Cross platform web saved",
+      "status": "in-progress"
+    },
+    "revision": 1
+  },
+  "browserErrors": []
+}
