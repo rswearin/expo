@@ -1,0 +1,493 @@
+{
+  "expoDraftHead": "8eaa81a8e67dac9db87956618ef4b158971cab99",
+  "mode": "android",
+  "device": {
+    "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36",
+    "viewport": [
+      360,
+      536
+    ],
+    "screen": [
+      360,
+      640
+    ],
+    "dpr": 2,
+    "touch": 5
+  },
+  "samplesPerBuildPerTaskPerCondition": 20,
+  "warmupsPerBuild": 2,
+  "networkConditions": {
+    "observed-network": null,
+    "shaped-40ms": {
+      "offline": false,
+      "latency": 40,
+      "downloadThroughput": 1250000,
+      "uploadThroughput": 625000
+    }
+  },
+  "builds": {
+    "expo": "Stock Expo SDK 58",
+    "next": "Final Expo #55184",
+    "start": "TanStack Start"
+  },
+  "results": {
+    "observed-network": {
+      "expo": {
+        "workerWall": [
+          21,
+          26
+        ],
+        "ticketWall": [
+          19,
+          23
+        ],
+        "workerOutsideTicket": [
+          2,
+          3
+        ],
+        "afterTTFB": [
+          135,
+          200
+        ],
+        "ttfb": [
+          118,
+          127
+        ],
+        "fcp": [
+          276,
+          324
+        ],
+        "lcp": [
+          276,
+          324
+        ],
+        "hydration": [
+          382,
+          404
+        ],
+        "firstConfirmedEdit": [
+          584,
+          602
+        ],
+        "tapToConfirmed": [
+          284,
+          301
+        ],
+        "retries": 0,
+        "jsCssEncoded": [
+          302776,
+          302792,
+          302788,
+          302827,
+          302818,
+          302831,
+          302768,
+          302811,
+          302772,
+          302886,
+          302799,
+          302819
+        ],
+        "jsCssRequests": [
+          6
+        ],
+        "colos": [
+          "LAX"
+        ],
+        "protocols": [
+          "h2"
+        ]
+      },
+      "next": {
+        "workerWall": [
+          19,
+          24
+        ],
+        "ticketWall": [
+          17,
+          20
+        ],
+        "workerOutsideTicket": [
+          2,
+          3
+        ],
+        "afterTTFB": [
+          136,
+          159
+        ],
+        "ttfb": [
+          108,
+          120
+        ],
+        "fcp": [
+          252,
+          264
+        ],
+        "lcp": [
+          252,
+          264
+        ],
+        "hydration": [
+          278,
+          317
+        ],
+        "firstConfirmedEdit": [
+          530,
+          559
+        ],
+        "tapToConfirmed": [
+          235,
+          247
+        ],
+        "retries": 0,
+        "jsCssEncoded": [
+          101523,
+          101434,
+          101383,
+          101528,
+          101462,
+          101442,
+          101500,
+          101471,
+          101441,
+          101498
+        ],
+        "jsCssRequests": [
+          3
+        ],
+        "colos": [
+          "LAX"
+        ],
+        "protocols": [
+          "h2"
+        ]
+      },
+      "start": {
+        "workerWall": [
+          20,
+          23
+        ],
+        "ticketWall": [
+          18,
+          21
+        ],
+        "workerOutsideTicket": [
+          2,
+          3
+        ],
+        "afterTTFB": [
+          139,
+          160
+        ],
+        "ttfb": [
+          116,
+          126
+        ],
+        "fcp": [
+          264,
+          272
+        ],
+        "lcp": [
+          264,
+          272
+        ],
+        "hydration": [
+          306,
+          316
+        ],
+        "firstConfirmedEdit": [
+          524,
+          540
+        ],
+        "tapToConfirmed": [
+          232,
+          244
+        ],
+        "retries": 0,
+        "jsCssEncoded": [
+          116861,
+          116811,
+          116858,
+          116891,
+          116957,
+          116960,
+          116944,
+          116886
+        ],
+        "jsCssRequests": [
+          3
+        ],
+        "colos": [
+          "LAX"
+        ],
+        "protocols": [
+          "h2"
+        ]
+      }
+    },
+    "shaped-40ms": {
+      "expo": {
+        "workerWall": [
+          21,
+          24
+        ],
+        "ticketWall": [
+          19,
+          22
+        ],
+        "workerOutsideTicket": [
+          2,
+          2
+        ],
+        "afterTTFB": [
+          132,
+          144
+        ],
+        "ttfb": [
+          114,
+          128
+        ],
+        "fcp": [
+          256,
+          264
+        ],
+        "lcp": [
+          256,
+          264
+        ],
+        "hydration": [
+          577,
+          584
+        ],
+        "firstConfirmedEdit": [
+          779,
+          794
+        ],
+        "tapToConfirmed": [
+          473,
+          485
+        ],
+        "retries": 20,
+        "jsCssEncoded": [
+          302776,
+          302831,
+          302744,
+          302827,
+          302917,
+          302852,
+          302752,
+          302756
+        ],
+        "jsCssRequests": [
+          6
+        ],
+        "colos": [
+          "LAX"
+        ],
+        "protocols": [
+          "h2"
+        ]
+      },
+      "next": {
+        "workerWall": [
+          20,
+          25
+        ],
+        "ticketWall": [
+          19,
+          23
+        ],
+        "workerOutsideTicket": [
+          1,
+          2
+        ],
+        "afterTTFB": [
+          139,
+          144
+        ],
+        "ttfb": [
+          111,
+          117
+        ],
+        "fcp": [
+          252,
+          256
+        ],
+        "lcp": [
+          252,
+          256
+        ],
+        "hydration": [
+          338,
+          347
+        ],
+        "firstConfirmedEdit": [
+          553,
+          565
+        ],
+        "tapToConfirmed": [
+          258,
+          272
+        ],
+        "retries": 1,
+        "jsCssEncoded": [
+          101434,
+          101442,
+          101462,
+          101383,
+          101520,
+          101523,
+          101441,
+          101411,
+          101449,
+          101471
+        ],
+        "jsCssRequests": [
+          3
+        ],
+        "colos": [
+          "LAX"
+        ],
+        "protocols": [
+          "h2"
+        ]
+      },
+      "start": {
+        "workerWall": [
+          21,
+          25
+        ],
+        "ticketWall": [
+          19,
+          23
+        ],
+        "workerOutsideTicket": [
+          1,
+          2
+        ],
+        "afterTTFB": [
+          139,
+          148
+        ],
+        "ttfb": [
+          112,
+          116
+        ],
+        "fcp": [
+          244,
+          260
+        ],
+        "lcp": [
+          244,
+          260
+        ],
+        "hydration": [
+          351,
+          360
+        ],
+        "firstConfirmedEdit": [
+          549,
+          566
+        ],
+        "tapToConfirmed": [
+          266,
+          277
+        ],
+        "retries": 1,
+        "jsCssEncoded": [
+          116811,
+          116886,
+          116912,
+          116865,
+          116894
+        ],
+        "jsCssRequests": [
+          3
+        ],
+        "colos": [
+          "LAX"
+        ],
+        "protocols": [
+          "h2"
+        ]
+      }
+    }
+  },
+  "pairedDifferencesMs": {
+    "observed-network": {
+      "lcp": {
+        "expo": {
+          "p75Difference": -60,
+          "bootstrap95": [
+            -196,
+            44
+          ]
+        },
+        "start": {
+          "p75Difference": -8,
+          "bootstrap95": [
+            -48,
+            100
+          ]
+        }
+      },
+      "confirmed": {
+        "expo": {
+          "p75Difference": -43.6,
+          "bootstrap95": [
+            -174.8,
+            -23.1
+          ]
+        },
+        "start": {
+          "p75Difference": 18.2,
+          "bootstrap95": [
+            -42.2,
+            51.2
+          ]
+        }
+      }
+    },
+    "shaped-40ms": {
+      "lcp": {
+        "expo": {
+          "p75Difference": -8,
+          "bootstrap95": [
+            -24,
+            16
+          ]
+        },
+        "start": {
+          "p75Difference": -4,
+          "bootstrap95": [
+            -12,
+            16
+          ]
+        }
+      },
+      "confirmed": {
+        "expo": {
+          "p75Difference": -228.8,
+          "bootstrap95": [
+            -347.3,
+            -207.1
+          ]
+        },
+        "start": {
+          "p75Difference": -1.4,
+          "bootstrap95": [
+            -25.2,
+            25.6
+          ]
+        }
+      }
+    }
+  },
+  "confirmedEdits": 120,
+  "matchingServerEditorMarkup": true,
+  "singleBackend": true,
+  "allUnauthenticatedProbeStatuses": [
+    404
+  ],
+  "directBackendStatus": 404
+}

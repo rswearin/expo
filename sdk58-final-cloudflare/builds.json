@@ -1,0 +1,88 @@
+{
+  "expoSdk58Packages": {
+    "expo": "58.0.26",
+    "expo-router": "58.0.32",
+    "expo-server": "58.1.1",
+    "react-native": "0.88.1"
+  },
+  "expoDraftHead": "8eaa81a8e67dac9db87956618ef4b158971cab99",
+  "tanstackStartVersion": "1.169.5",
+  "stockAppConfigSHA256": "27084c52fa7c589399339ba5256ce7f168d2396482d06ffdfdedc9fda0078cb9",
+  "builds": {
+    "expo": {
+      "serverEntrySHA256": "28d6aca2de708b42d358ff7063ece452d5ae66d5b69c9b9b6292c8f5bf3c392f",
+      "startupAssets": [
+        {
+          "path": "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+          "sha256": "ed029a14640c8d4a56d774d9ecbb050f26209efb014f73406738bb532b00ee92",
+          "decodedBytes": 315
+        },
+        {
+          "path": "/_expo/static/js/web/__expo-metro-runtime-ac21ac4ed06c488933b7fd961cf7202e.js",
+          "sha256": "1b8ed76ac1954f8f002e99fdf87ecd5c5dbc0062c9833dfc48b1191b604b1f5a",
+          "decodedBytes": 3720
+        },
+        {
+          "path": "/_expo/static/js/web/__common-5b634822c49a2fd681a37479a463a727.js",
+          "sha256": "6807c4b0fa7f0365d2e55f3425301de18bdc1448d226148ce66fc54ee2ae1215",
+          "decodedBytes": 18159
+        },
+        {
+          "path": "/_expo/static/js/web/entry-aa0cb5f1213eca7224f7b4b819b14c2a.js",
+          "sha256": "3bd47b90f4470d7351d069ad0fb78366076ff71781e85b20d7a61e0ed690c9bd",
+          "decodedBytes": 1118120
+        },
+        {
+          "path": "/_expo/static/js/web/_layout-50efab32ed7173f9566454e9222054df.js",
+          "sha256": "526770b1e4c73770d8150a1dac5d49f6fc47f8ef77347c06e75da0dcf25f022c",
+          "decodedBytes": 511
+        },
+        {
+          "path": "/_expo/static/js/web/index-9678de01a76b4feec8dc4d7dcdabb543.js",
+          "sha256": "99f3b1310276e84b9daf28029d1658d46729f61fb6211a57722eb50ee7eaa070",
+          "decodedBytes": 7701
+        }
+      ]
+    },
+    "next": {
+      "serverEntrySHA256": "e7c556fe3aecb283e01ff16ce49e71399dcdb46a58256a20de04971db0c93e27",
+      "startupAssets": [
+        {
+          "path": "/_expo/static/css/dom-ticket-b58a573a9a67261a2835272c12403571.css",
+          "sha256": "ed029a14640c8d4a56d774d9ecbb050f26209efb014f73406738bb532b00ee92",
+          "decodedBytes": 315
+        },
+        {
+          "path": "/_expo/static/js/web/__expo-startup-639d6d307e1046d4f510bad2544290c0.js",
+          "sha256": "fcfeaed8732465aebd82c1af39b20fc8cf528ef9fe5afce7ca2969a248857626",
+          "decodedBytes": 15492
+        },
+        {
+          "path": "/_expo/static/js/web/entry-f4b9c6a0f3cebf095b4deb4fed219a88.js",
+          "sha256": "ad7bfbb7d6dd25ce305f34bfb712ef08c890a283ee67699d908d2930882198c9",
+          "decodedBytes": 307206
+        }
+      ]
+    },
+    "start": {
+      "serverEntrySHA256": "fc749a742e8e6eb49e369b5bb9e866e62a64f6b9df98a5bb7be6d6dad7136786",
+      "startupAssets": [
+        {
+          "path": "/assets/dom-ticket-BuZwRCPa.css",
+          "sha256": "8ab24e38374e8be09e05b2eec359aef414215f4ff391fab447a2f28a18c3cd9b",
+          "decodedBytes": 316
+        },
+        {
+          "path": "/assets/index-DqRJ4eI7.js",
+          "sha256": "3c373a6c558b80081532b9486cfab336c74eccf62eadb4ca71fa0e04e29292bc",
+          "decodedBytes": 345481
+        },
+        {
+          "path": "/assets/routes-BjNMVgiu.js",
+          "sha256": "bd9615ff049555e915f454bab3861cab1e3eb419e499678a87fb18ea0ffae185",
+          "decodedBytes": 5777
+        }
+      ]
+    }
+  }
+}
