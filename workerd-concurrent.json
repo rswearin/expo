@@ -1,0 +1,6 @@
+{
+  "distinctConcurrentSsrLoaderResponses": 32,
+  "concurrentTicketWrites": 12,
+  "writesAccepted": 1,
+  "staleWritesRejected": 11
+}

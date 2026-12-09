@@ -1,0 +1,104 @@
+{
+  "chromium": {
+    "version": "159.0.8154.58",
+    "cases": {
+      "server-rendered ticket with JavaScript disabled": {
+        "passed": true,
+        "result": "stock Expo, candidate and TanStack render identical editor DOM"
+      },
+      "keyboard edit and cross-stack ticket save": {
+        "passed": true,
+        "result": "keyboard save and agent edit propagated to both controls"
+      },
+      "preserve escaped and empty repeated values (compiled)": {
+        "passed": false,
+        "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'literal space',\n+   'literal/slash',\n-   'literal%20space',\n-   'literal%2Fslash',\n    '',\n    'a,b'\n  ]\n"
+      },
+      "preserve escaped and empty repeated values (compatibility)": {
+        "passed": true,
+        "result": [
+          "literal%20space",
+          "literal%2Fslash",
+          "",
+          "a,b"
+        ]
+      },
+      "router back state and browser back/forward after Tabs (compiled)": {
+        "passed": false,
+        "message": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /can go back/. Input:\n\n'/browser-slot/two | done | no previous route'\n"
+      },
+      "router back state and browser back/forward after Tabs (compatibility)": {
+        "passed": true,
+        "result": "/browser-slot/two | done | can go back"
+      }
+    }
+  },
+  "firefox": {
+    "version": "159.0",
+    "cases": {
+      "server-rendered ticket with JavaScript disabled": {
+        "passed": true,
+        "result": "stock Expo, candidate and TanStack render identical editor DOM"
+      },
+      "keyboard edit and cross-stack ticket save": {
+        "passed": true,
+        "result": "keyboard save and agent edit propagated to both controls"
+      },
+      "preserve escaped and empty repeated values (compiled)": {
+        "passed": false,
+        "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'literal space',\n+   'literal/slash',\n-   'literal%20space',\n-   'literal%2Fslash',\n    '',\n    'a,b'\n  ]\n"
+      },
+      "preserve escaped and empty repeated values (compatibility)": {
+        "passed": true,
+        "result": [
+          "literal%20space",
+          "literal%2Fslash",
+          "",
+          "a,b"
+        ]
+      },
+      "router back state and browser back/forward after Tabs (compiled)": {
+        "passed": false,
+        "message": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /can go back/. Input:\n\n'/browser-slot/two | done | no previous route'\n"
+      },
+      "router back state and browser back/forward after Tabs (compatibility)": {
+        "passed": true,
+        "result": "/browser-slot/two | done | can go back"
+      }
+    }
+  },
+  "webkit": {
+    "version": "27.2",
+    "cases": {
+      "server-rendered ticket with JavaScript disabled": {
+        "passed": true,
+        "result": "stock Expo, candidate and TanStack render identical editor DOM"
+      },
+      "keyboard edit and cross-stack ticket save": {
+        "passed": true,
+        "result": "keyboard save and agent edit propagated to both controls"
+      },
+      "preserve escaped and empty repeated values (compiled)": {
+        "passed": false,
+        "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'literal space',\n+   'literal/slash',\n-   'literal%20space',\n-   'literal%2Fslash',\n    '',\n    'a,b'\n  ]\n"
+      },
+      "preserve escaped and empty repeated values (compatibility)": {
+        "passed": true,
+        "result": [
+          "literal%20space",
+          "literal%2Fslash",
+          "",
+          "a,b"
+        ]
+      },
+      "router back state and browser back/forward after Tabs (compiled)": {
+        "passed": false,
+        "message": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /can go back/. Input:\n\n'/browser-slot/two | done | no previous route'\n"
+      },
+      "router back state and browser back/forward after Tabs (compatibility)": {
+        "passed": true,
+        "result": "/browser-slot/two | done | can go back"
+      }
+    }
+  }
+}

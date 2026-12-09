@@ -1,0 +1,21 @@
+chromium	navigator	/direct-tabs SSR, hydration, and switching tabs passed
+chromium	graph	compiled graph group, dynamic loader, client navigation, history, sitemap and 404 passed
+chromium	slot-runtime	NativeTabs trigger labels rendered during SSR and the tabs switched after hydration
+chromium	startup-boundary	SSR generateMetadata, browser Head updates and cleanup, and the deferred 404 passed
+chromium	navigator-export	Public stack, tab, drawer and action exports passed SSR and hydration
+chromium	browser-slot	Browser Slot SSR, hydration, loader queries, setParams, browser history and lazy Tabs passed
+chromium	dom-host	DOM hydration, client navigation to a styled React Native View, and browser history passed
+firefox	navigator	/direct-tabs SSR, hydration, and switching tabs passed
+firefox	graph	compiled graph group, dynamic loader, client navigation, history, sitemap and 404 passed
+firefox	slot-runtime	NativeTabs trigger labels rendered during SSR and the tabs switched after hydration
+firefox	startup-boundary	SSR generateMetadata, browser Head updates and cleanup, and the deferred 404 passed
+firefox	navigator-export	Public stack, tab, drawer and action exports passed SSR and hydration
+firefox	browser-slot	Browser Slot SSR, hydration, loader queries, setParams, browser history and lazy Tabs passed
+firefox	dom-host	DOM hydration, client navigation to a styled React Native View, and browser history passed
+webkit	navigator	/direct-tabs SSR, hydration, and switching tabs passed
+webkit	graph	compiled graph group, dynamic loader, client navigation, history, sitemap and 404 passed
+webkit	slot-runtime	NativeTabs trigger labels rendered during SSR and the tabs switched after hydration
+webkit	startup-boundary	SSR generateMetadata, browser Head updates and cleanup, and the deferred 404 passed
+webkit	navigator-export	Public stack, tab, drawer and action exports passed SSR and hydration
+webkit	browser-slot	Browser Slot SSR, hydration, loader queries, setParams, browser history and lazy Tabs passed
+webkit	dom-host	DOM hydration, client navigation to a styled React Native View, and browser history passed

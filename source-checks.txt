@@ -1,0 +1,50 @@
+Exact Expo source comparison on Ubuntu with Expo’s frozen workspace lockfile.
+Upstream comparison: 95394748fb13dfd7e05a701c601d456659c18358.
+Draft proposal: c2ccdb5eb325f48f989a75ca28eb1025944c2c3e.
+
+Both commits built 48 package tasks.
+Upstream passed the Router, CLI and Metro typechecks and the Router, CLI, Metro and Router Server Jest suites.
+The proposal passed Router typecheck and Router Server Jest. CLI and Metro typechecks and Jest suites failed.
+Router Jest on the proposal: 554 suites passed, 10 failed. 6,699 tests passed, 24 failed, 9 skipped.
+Router Jest on upstream: 556 suites passed. 6,707 tests passed, 9 skipped.
+The initial export integration attempt stopped on both commits because the test fixture was not built.
+
+Typecheck diagnostics from the proposal
+src/serializer/__tests__/scopeHoistWebModules.test.ts(45,50): error TS7031: Binding element 'type' implicitly has an 'any' type.
+src/serializer/__tests__/scopeHoistWebModules.test.ts(75,31): error TS7031: Binding element 'type' implicitly has an 'any' type.
+src/serializer/__tests__/scopeHoistWebModules.test.ts(78,18): error TS7031: Binding element 'metadata' implicitly has an 'any' type.
+src/serializer/__tests__/scopeHoistWebModules.test.ts(92,63): error TS2322: Type 'string | undefined' is not assignable to type 'string'.
+src/serializer/scopeHoistWebModules.ts(84,10): error TS7030: Not all code paths return a value.
+src/transform-worker/metro-transform-worker.ts(609,7): error TS2345: Argument of type '{ version: 3; sources: string[]; debugId?: string | undefined; file?: string | undefined; mappings: string; names: readonly string[]; sourcesContent?: (string | null)[] | undefined; sourceRoot?: string | undefined; ignoreList?: number[] | undefined; x_google_ignoreList?: number[] | undefined; x_hermes_function_offse...' is not assignable to parameter of type 'EncodedTransformerSourceMap | undefined'.
+src/start/server/metro/MetroBundlerDevServer.ts(579,13): error TS2353: Object literal may only specify known properties, and 'matcher' does not exist in type '{ browserSlot?: object | undefined; }'.
+src/start/server/metro/__tests__/classifyBrowserSlotRoutes-test.ts(66,52): error TS2345: Argument of type '{ root: { type: "layout"; route: string; children: { type: "route"; children: never[]; dynamic: null; contextKey: string; route: string; }[]; dynamic: null; contextKey: string; }; linking: { screens: {}; }; }' is not assignable to parameter of type 'CompiledRouteGraph'.
+src/start/server/metro/classifyBrowserSlotRoutes.ts(86,16): error TS7030: Not all code paths return a value.
+../metro-config/src/serializer/scopeHoistWebModules.ts(84,10): error TS7030: Not all code paths return a value.
+../metro-config/src/transform-worker/metro-transform-worker.ts(609,7): error TS2345: Argument of type '{ version: 3; sources: string[]; debugId?: string | undefined; file?: string | undefined; mappings: string; names: readonly string[]; sourcesContent?: (string | null)[] | undefined; sourceRoot?: string | undefined; ignoreList?: number[] | undefined; x_google_ignoreList?: number[] | undefined; x_hermes_function_offse...' is not assignable to parameter of type 'EncodedTransformerSourceMap | undefined'.
+../../expo-router/src/global-state/useStore.ts(23,42): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../getRoutes.js'?
+../../expo-router/src/native-tabs/NativeBottomTabsRouter.tsx(150,12): error TS1362: 'RouterActionHandling' cannot be used as a value because it was exported using 'export type'.
+
+Jest suites which failed on the proposal
+iOS src/__tests__/lazy-anchors.test.ios.tsx
+Web src/__tests__/replaces-external-url.test.web.tsx
+Node src/__tests__/replaces-external-url.test.web.tsx
+iOS src/link/zoom/__tests__/usePreventZoomTransitionDismissal.test.ios.tsx
+Web src/__tests__/tab-back-history.test.web.tsx (5.54 s)
+iOS src/link/__tests__/Link.test.native.tsx
+Android src/link/__tests__/Link.test.native.tsx
+Node src/__tests__/browser-slot-set-params-test.web.tsx
+Web src/react-navigation/elements/__tests__/Screen.test.web.tsx
+Web src/react-navigation/bottom-tabs/__tests__/index.test.web.tsx
+@expo/cli src/start/server/metro/__tests__/classifyBrowserSlotRoutes-test.ts
+@expo/metro-config src/serializer/__tests__/scopeHoistWebModules.test.ts
+
+Static check of the changed files
+oxfmt checked 102 changed TypeScript files. MetroBundlerDevServer.ts and withMetroMultiPlatform.ts require formatting on the proposal. Both pass at the upstream commit.
+
+Routing matcher comparison
+Upstream, patched runtime, and serialized matcher agreed on 12288 cases.
+
+Comparative fixture exports after building both fixture apps
+Upstream: SSR loaders, static splitting, and serializer plug-ins passed. The static-rendering command timed out. Totals: 126 passed, 18 failed, 4 skipped.
+Proposal: Metro could not resolve ../../../vendor/react-fast-compare from expo-router/build/esm/react-navigation/routers/attachRouteState.js. The error interrupted web exports in all four suites. Totals: 20 passed, 130 failed, 7 skipped.
+Both source commits produced iOS and Android JavaScript export bundles with --no-bytecode.

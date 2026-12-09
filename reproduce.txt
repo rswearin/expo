@@ -1,0 +1,65 @@
+Browser Slot parity reproduction
+
+Use the same SDK 58 app configuration for each run. Set web.output to "server"
+and add the expo-router plugin. Build the web export with Expo's documented SSR
+workflow and serve it with the Expo Server workerd adapter. Compare stock Expo
+to the patched framework packages from the PR. Keep the app code unchanged.
+
+app/_layout.tsx
+
+import { Slot } from 'expo-router';
+export default function Layout() {
+  return <Slot />;
+}
+
+app/browser-slot/[id].tsx
+
+import { Link, useCanGoBack, useLocalSearchParams, useRouter } from 'expo-router';
+export default function Screen() {
+  const router = useRouter();
+  const { id, filter } = useLocalSearchParams();
+  const canGoBack = useCanGoBack();
+  return (
+    <main>
+      <h1>{id} {filter}</h1>
+      <p>{canGoBack ? 'can go back' : 'no previous route'}</p>
+      <button onClick={() => router.setParams({ filter: 'edited' })}>Edit filter</button>
+      <Link href="/browser-slot/two?filter=done">Next Slot route</Link>
+      <Link href="/legacy-tabs">Open tabs</Link>
+    </main>
+  );
+}
+
+app/legacy-tabs/_layout.tsx
+
+import { Tabs } from 'expo-router';
+export default function Layout() {
+  return <Tabs />;
+}
+
+app/legacy-tabs/index.tsx
+
+import { Text } from 'react-native';
+export default function Screen() {
+  return <Text>First tab</Text>;
+}
+
+Escaped repeated parameters
+
+1. Open /browser-slot/one?filter=open&tag=literal%2520space&tag=literal%252Fslash&tag=&tag=a%2Cb#details.
+2. Click Edit filter.
+3. Check new URL(location.href).searchParams.getAll('tag').
+   Expected: ['literal%20space', 'literal%2Fslash', '', 'a,b'].
+   The compiled prototype yields ['literal space', 'literal/slash', '', 'a,b'].
+4. To obtain the compatibility control on the patched export, start a fresh
+   document at the same URL, click Open tabs, go back, and click Edit filter.
+
+Navigator handoff and router back state
+
+1. Open /browser-slot/one?filter=open in a fresh document.
+2. Click Next Slot route and verify that the route shows "can go back".
+3. Click Open tabs, then press the browser's Back button.
+4. The browser returns to /browser-slot/two?filter=done. The prototype reports
+   "no previous route" even though another browser Back returns to Slot one.
+5. For the compatibility control, visit Tabs and press Back immediately after
+   step 1 to switch to the existing router, then follow steps 2 through 4.
